@@ -4,17 +4,17 @@ Github markdown examples/Cheat sheet for markdown on Github
 
 # Table of Contents
 1. [Topic Title](#Topic-Title)
-2. [Topic subtitle](#Topic-subtitle)
-3. [Topic subsubtitle](#Topic-subtitle)
-4. [Topic subsubsubsubtitle](#Topic-subtitle)
+2. [Topic subtitle](#Topic-subtitle-1)
+3. [Topic subsubtitle](#Topic-subtitle-2)
+4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
 
 
 
 
 # Topic Title
-## Topic subtitle
-### Topic subtitle
-#### Topic subtitle
+## Topic subtitle 1
+### Topic subtitle 2
+#### Topic subtitle 3
 
 Here comes my text. The next one is a set of steps:
 1. Step 1.
@@ -28,7 +28,8 @@ Here comes my text. The next one is a set of steps:
 1. 
 1. 
 
-> text for a quote 
+> text for a quote - 
+> A noble spirit embiggens the smallest mind. - Jebediah Springfield 
 
 | col1 | col2| col3 |
 --- | --- | ---
