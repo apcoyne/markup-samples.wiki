@@ -24,9 +24,7 @@ Here comes my text. The next one is a set of steps:
 5. step 5....
 
 [apcoyne100@gmail.com](mailto:apcoyne100@gmail.com)
-* 1. 1. 1. 
-1. 
-1. 
+
 
 > text for a quote - 
 > A noble spirit embiggens the smallest mind. - Jebediah Springfield 
@@ -38,14 +36,19 @@ Tables in the wiki:
 
 | **Information type** | **Description** |
  --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+| info one | this is the first part of the description element of the table |
+| info two | this is the second part of the description element of the table |
+| info three | this is the third part of the description element of the table |
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
+
+![image alt text](link to the image here)
+![nyan cat](https://user-images.githubusercontent.com/32199375/157238831-c4cd3419-e02f-4f0e-8dc3-573609eac6ef.png)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=jIQ6UV2onyI">
-         <img src="https://upload.wikimedia.org/wikipedia/en/e/ed/Nyan_cat_250px_frame.PNG">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://upload.wikimedia.org/wikipedia/en/e/ed/Nyan_cat_250px_frame.PNG" style="width:100%;">
       </a>
 </div>
+
+
